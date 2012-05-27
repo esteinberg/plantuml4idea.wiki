@@ -2,7 +2,7 @@ So you want to amend a plugin?! You came to the right place!
 
 ## Modify the plugin
 
-1. Set properties in **pom.xml**
+Set properties in **pom.xml**
 * idea.home
 * idea.plug
 
