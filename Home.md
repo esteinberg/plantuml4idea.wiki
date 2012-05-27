@@ -1,3 +1,3 @@
 Welcome to the plantuml4idea wiki!
 
-## Guide to Developing Plugin
+## [[Plugin Development Guide|Plugin Development Guide]]
