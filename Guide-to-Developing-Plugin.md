@@ -1,7 +1,12 @@
 So you want to amend a plugin?! You came to the right place!
 
+## Setting up the environment
+
+**Warning!** By default, IDEA ignores files with extension _.ft_. For correct work you need to configure IDE:
+File -> Settings -> Compiler -> Resource Patterns
+
 ## Modify the plugin
 
-## Installing your plugin
+## Installing plugin
 
-## Publishing your plugin for others to install
+## Publishing plugin
