@@ -4,6 +4,7 @@ So you want to amend a plugin?! You came to the right place!
 
 **Warning!** By default, IDEA ignores files with extension _.ft_. For correct work you need to configure IDE:
 File -> Settings -> Compiler -> Resource Patterns
+![Compiler Settings](https://github.com/downloads/esteinberg/plantuml4idea/Compiler%20setup.png)
 
 ## Modify the plugin
 
