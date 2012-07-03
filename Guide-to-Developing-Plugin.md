@@ -13,3 +13,4 @@ So you want to amend a plugin?! You came to the right place!
 ## Installing plugin
 
 ## Publishing plugin
+Please submit your patches and they will be published shortly!
