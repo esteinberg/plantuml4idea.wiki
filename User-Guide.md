@@ -8,7 +8,8 @@ Enjoy!
 ## Features
 
 * PlantUML tool window renders PlantUML source code in currently selected editor
-** Note that @startuml tag is required
 * Copy to Clipboard button allows to place PNG image into clipboard
 * Save As button allows to save diagram as PNG or EPS
 * About dialog shows some basic information and allows to test Graphviz installation. 
+
+Note that @startuml tag is required
